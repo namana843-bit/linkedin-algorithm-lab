@@ -1,0 +1,60 @@
+{
+  "platform": "LinkedIn",
+  "data": "SIMULATED (seeded generator, see backend/simulate.py)",
+  "n_train": 3200,
+  "n_test": 800,
+  "features": [
+    "hook_ok",
+    "hook_len",
+    "question",
+    "media",
+    "link",
+    "words_fit",
+    "hashtag_excess",
+    "caps_run",
+    "cta",
+    "lines",
+    "media_x_question"
+  ],
+  "test_r2_mlp": 0.6407809418696124,
+  "test_r2_ridge_baseline": 0.6515119515341135,
+  "test_r2_mean_baseline": 0.0,
+  "test_mse_mlp": 0.10409260516527173,
+  "history": [
+    {
+      "epoch": 0,
+      "train_mse": 0.11681766118613675,
+      "val_mse": 0.11002879870459222
+    },
+    {
+      "epoch": 25,
+      "train_mse": 0.09895341522264532,
+      "val_mse": 0.10211271239805567
+    },
+    {
+      "epoch": 50,
+      "train_mse": 0.09676938844276081,
+      "val_mse": 0.10379764986552346
+    },
+    {
+      "epoch": 75,
+      "train_mse": 0.09704373417698577,
+      "val_mse": 0.10725323537124436
+    },
+    {
+      "epoch": 100,
+      "train_mse": 0.09531632304602762,
+      "val_mse": 0.1027734433164513
+    },
+    {
+      "epoch": 125,
+      "train_mse": 0.09729699890929822,
+      "val_mse": 0.10315816146980628
+    },
+    {
+      "epoch": 149,
+      "train_mse": 0.09500819752307937,
+      "val_mse": 0.10202397940970617
+    }
+  ]
+}
